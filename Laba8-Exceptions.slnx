@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laba8-Exceptions/Laba8-Exceptions.vcxproj" Id="300efc6f-e9c5-4a62-8873-1a0e0819f91e" />
+</Solution>
